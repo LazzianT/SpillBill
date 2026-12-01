@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+frontend/dist/
+backend/node_modules/
+.impeccable/
+.playwright-mcp/
+.superpowers/
+artifacts/
